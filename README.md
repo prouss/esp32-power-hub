@@ -1,6 +1,6 @@
 # ESP32 power hub
 
-A small passive board that shares 5V and 3.3V between six 3-pin connectors.
+A small passive board that shares 5V and 3.3V between six JST-XH 3-pin connectors.
 All six are wired in parallel, so any one of them can be the power input.
 
 ![3D render of the rev A board](docs/board-render-rev-a.png)
