@@ -1,0 +1,301 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "7c3f4da6-8ccb-51fa-9614-4e3e32a032a2") (paper "A4") (title_block (title "5V / 3.3V power distribution board") (date "2026-12-25") (rev "B")) (lib_symbols 	(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	) 	(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 63.5 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d864a693-16da-5cd4-b353-540216966992") (property "Reference" "J1" (at 63.5 57.15 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 63.5 69.85 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 63.5 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 63.5 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 63.5 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 63.5 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d420cf5a-b2a9-52c5-90b4-0649de588f2b")) (pin "2" (uuid "e5cfa300-4352-528a-bd28-9e986dd61cb0")) (pin "3" (uuid "95e8113c-837a-5113-8108-9950017cf418")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J1") (unit 1)))))
+(wire (pts (xy 58.42 60.96) (xy 53.34 60.96)) (stroke (width 0) (type default)) (uuid "bfb1166e-a600-560a-82b2-14adf0c8be1f"))
+(global_label "+5V" (shape passive) (at 53.34 60.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "de3cb53e-e829-5bdb-aabe-5dda7ce96915"))
+(wire (pts (xy 58.42 63.5) (xy 53.34 63.5)) (stroke (width 0) (type default)) (uuid "3b873089-3a3c-506d-8384-2a99b269d2c3"))
+(global_label "GND" (shape passive) (at 53.34 63.5 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "41c3d425-0455-5f43-bec8-a25329e70836"))
+(wire (pts (xy 58.42 66.04) (xy 53.34 66.04)) (stroke (width 0) (type default)) (uuid "2af20e1e-b783-5ce9-bc24-c913f7f1ae24"))
+(global_label "+3V3" (shape passive) (at 53.34 66.04 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3acd06cb-3a24-52e8-9dd0-8b56766c14d5"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 114.3 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ce23a6ac-a2ab-5ea4-ab80-1b262dc548d8") (property "Reference" "J2" (at 114.3 57.15 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 114.3 69.85 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 114.3 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 114.3 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 114.3 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 114.3 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d5fc98e7-f961-51dd-b0a7-8864d63db994")) (pin "2" (uuid "7dd8220e-f127-5d5f-a7e1-c7df37a48d85")) (pin "3" (uuid "82ecf611-272f-5f66-b22e-dffa7c9d105a")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J2") (unit 1)))))
+(wire (pts (xy 109.22 60.96) (xy 104.14 60.96)) (stroke (width 0) (type default)) (uuid "3225f930-b208-5c78-a079-e6737bba53b3"))
+(global_label "+5V" (shape passive) (at 104.14 60.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5f6fd4bb-3eb7-5d3e-9017-a6f0e903a123"))
+(wire (pts (xy 109.22 63.5) (xy 104.14 63.5)) (stroke (width 0) (type default)) (uuid "f3d58974-0182-50cd-8dba-505a26b37ee2"))
+(global_label "GND" (shape passive) (at 104.14 63.5 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "896f28a8-81ba-5017-ba3f-d133f5ee530f"))
+(wire (pts (xy 109.22 66.04) (xy 104.14 66.04)) (stroke (width 0) (type default)) (uuid "ccba1b72-b561-53d4-bc3b-3d401a8c90a0"))
+(global_label "+3V3" (shape passive) (at 104.14 66.04 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d3c3e188-de74-5be9-86bb-5f97b0a8f88f"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 165.1 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7cfb4443-a97d-5ad7-adf7-7a7bf5644a45") (property "Reference" "J3" (at 165.1 57.15 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 165.1 69.85 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 165.1 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 165.1 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 165.1 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 165.1 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c02b3e5f-99da-5987-8a82-4ec4c4b224ca")) (pin "2" (uuid "0b2c08f3-20e9-595e-a763-96dd6b59830d")) (pin "3" (uuid "07bfcd2d-a732-531b-8053-6b45e000f96e")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J3") (unit 1)))))
+(wire (pts (xy 160.02 60.96) (xy 154.94 60.96)) (stroke (width 0) (type default)) (uuid "ddd0f46e-a6da-5f0f-b7b8-9196c4dd6b68"))
+(global_label "+5V" (shape passive) (at 154.94 60.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ca4b8075-e9e0-59fd-81f5-61af60a9ab80"))
+(wire (pts (xy 160.02 63.5) (xy 154.94 63.5)) (stroke (width 0) (type default)) (uuid "e7c0c112-fa1c-5cba-9866-978833dfb76e"))
+(global_label "GND" (shape passive) (at 154.94 63.5 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "573c1b8a-ca5c-50ab-a26f-5c8be98eaff3"))
+(wire (pts (xy 160.02 66.04) (xy 154.94 66.04)) (stroke (width 0) (type default)) (uuid "e3fa408a-e216-5832-8308-a8fe37479e73"))
+(global_label "+3V3" (shape passive) (at 154.94 66.04 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "21de2fe7-5d9f-5a5f-b000-b594300d3a3f"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 63.5 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "08e26eb8-d529-5ec9-9bad-9464ab1d6fef") (property "Reference" "J4" (at 63.5 87.63 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 63.5 100.33 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 63.5 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 63.5 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 63.5 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 63.5 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4261ab0a-71de-5f0b-b126-7110c7e565e6")) (pin "2" (uuid "01d7752f-74aa-5286-a68d-12b16119204d")) (pin "3" (uuid "ce7205dc-91b8-5421-ab08-908c3a31851f")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J4") (unit 1)))))
+(wire (pts (xy 58.42 91.44) (xy 53.34 91.44)) (stroke (width 0) (type default)) (uuid "1cdc4e29-0801-570c-8430-8447ffce7701"))
+(global_label "+5V" (shape passive) (at 53.34 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "26b259b8-57a4-56a0-b042-3b54e625be83"))
+(wire (pts (xy 58.42 93.98) (xy 53.34 93.98)) (stroke (width 0) (type default)) (uuid "1f0e24d0-f5c2-5495-b126-e4e8519bdf61"))
+(global_label "GND" (shape passive) (at 53.34 93.98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a08af8d8-1b33-51c8-b576-6724ae6f4fed"))
+(wire (pts (xy 58.42 96.52) (xy 53.34 96.52)) (stroke (width 0) (type default)) (uuid "0d31ce82-270e-51e5-9561-68b060a3402d"))
+(global_label "+3V3" (shape passive) (at 53.34 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "27d76092-f82c-54bd-915c-de21d399ecda"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 114.3 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "17aa23d3-63ef-5f2a-b26c-7b8554443ea3") (property "Reference" "J5" (at 114.3 87.63 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 114.3 100.33 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 114.3 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 114.3 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 114.3 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 114.3 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "407996fe-ca0e-5f92-bce6-714f7ed14f16")) (pin "2" (uuid "121e4a66-bad1-5ad6-85e3-3a55d566cade")) (pin "3" (uuid "d4c62f60-a6f8-5a7c-bee8-b820e9bacb1b")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J5") (unit 1)))))
+(wire (pts (xy 109.22 91.44) (xy 104.14 91.44)) (stroke (width 0) (type default)) (uuid "f762176d-5a09-5caf-a891-d040f79c0bfe"))
+(global_label "+5V" (shape passive) (at 104.14 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "43a20ae4-65ae-598d-9bac-8e232d0a8ea4"))
+(wire (pts (xy 109.22 93.98) (xy 104.14 93.98)) (stroke (width 0) (type default)) (uuid "f271b523-aa70-5b77-a1b1-b1b2d46a5d7d"))
+(global_label "GND" (shape passive) (at 104.14 93.98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "414170f1-d37b-5d15-ba3c-f40b4ea12a30"))
+(wire (pts (xy 109.22 96.52) (xy 104.14 96.52)) (stroke (width 0) (type default)) (uuid "36e9356b-4fc7-534d-aae1-a53622d842e9"))
+(global_label "+3V3" (shape passive) (at 104.14 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "56744b46-684c-59d8-a941-57db1f81a052"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 165.1 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d07cae0-fccc-5462-8409-e68798779c42") (property "Reference" "J6" (at 165.1 87.63 0) (effects (font (size 1.27 1.27)))) (property "Value" "JST-XH 3-pin" (at 165.1 100.33 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical" (at 165.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 165.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 165.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "MPN" "JST B3B-XH-A" (at 165.1 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c3f0d9bc-f2a3-54fe-be46-a8217a588ed8")) (pin "2" (uuid "2ab5536c-3ea5-58c2-b1fb-2929f8706fb0")) (pin "3" (uuid "21172086-422f-5ec9-bacd-21efc6c64200")) (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "J6") (unit 1)))))
+(wire (pts (xy 160.02 91.44) (xy 154.94 91.44)) (stroke (width 0) (type default)) (uuid "ba26bad1-e600-5c2c-9d6e-d36cddbdbc68"))
+(global_label "+5V" (shape passive) (at 154.94 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e4e73ca1-d895-51b8-86c7-ff3b1af88ecc"))
+(wire (pts (xy 160.02 93.98) (xy 154.94 93.98)) (stroke (width 0) (type default)) (uuid "94dbfa42-5505-509c-ad7c-b9cf1386d58b"))
+(global_label "GND" (shape passive) (at 154.94 93.98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5f31fa28-b879-5f61-a6c4-b903e19dd06d"))
+(wire (pts (xy 160.02 96.52) (xy 154.94 96.52)) (stroke (width 0) (type default)) (uuid "0e6155fb-9d73-5ee4-ab90-bbb74dc21fcc"))
+(global_label "+3V3" (shape passive) (at 154.94 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4add7ee0-66ba-5187-b40d-52115afa5f30"))
+(symbol (lib_id "Mechanical:MountingHole") (at 190.5 137.16 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "fc788321-0ca2-55ab-a89a-9ef2403d4032") (property "Reference" "H1" (at 190.5 132.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "M2.5" (at 190.5 142.24 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 190.5 137.16 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 190.5 137.16 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 190.5 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 203.2 137.16 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "fd8c3e44-2c03-5936-b5c9-352da757fddd") (property "Reference" "H2" (at 203.2 132.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "M2.5" (at 203.2 142.24 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "~" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))  (instances (project "power-hub" (path "/7c3f4da6-8ccb-51fa-9614-4e3e32a032a2" (reference "H2") (unit 1)))))
+(text "CONNECTORS: all six are wired in parallel. Any one can be the supply input." (exclude_from_sim no) (at 40.64 45.72 0) (effects (font (size 2 2)) (justify left)) (uuid "cddffd29-6571-524b-86c3-59809498c659"))
+(text "Pin 1 = 5V   Pin 2 = GND (centre)   Pin 3 = 3.3V" (exclude_from_sim no) (at 40.64 50.8 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "1cd44a39-693d-577d-bbcd-72351e0533ee"))
+(text "MOUNTING" (exclude_from_sim no) (at 185.42 114.3 0) (effects (font (size 2 2)) (justify left)) (uuid "0bc917ee-e53b-5308-892a-8b452fe4fc84"))
+(sheet_instances (path "/" (page "1"))) (embedded_fonts no))

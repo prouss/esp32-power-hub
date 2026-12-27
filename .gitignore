@@ -1,0 +1,13 @@
+# KiCad local state, backups and locks
+*.kicad_prl
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.lck
+~*
+_autosave-*
+fp-info-cache
+
+# Generated reports
+*.rpt
