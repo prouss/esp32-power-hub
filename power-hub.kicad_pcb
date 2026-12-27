@@ -2283,7 +2283,7 @@
 			)
 		)
 	)
-	(gr_text "POWER HUB REV B"
+	(gr_text "POWER HUB REV A"
 		(at 117 86.5 0)
 		(layer "B.SilkS")
 		(uuid "396980ee-1132-4ad8-a419-cc44a817e6d5")
@@ -2299,6 +2299,18 @@
 		(at 117 93.5 0)
 		(layer "B.SilkS")
 		(uuid "badd409e-1eff-4814-905b-15020a729504")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "LICENSED UNDER CERN-OHL-W V2"
+		(at 117 98.4 0)
+		(layer "B.SilkS")
+		(uuid "c237fa2d-7c33-4343-b4f0-e1f0ba36bcd0")
 		(effects
 			(font
 				(size 0.9 0.9)

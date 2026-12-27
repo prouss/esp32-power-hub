@@ -1,4 +1,4 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "7c3f4da6-8ccb-51fa-9614-4e3e32a032a2") (paper "A4") (title_block (title "5V / 3.3V power distribution board") (date "2026-12-25") (rev "B")) (lib_symbols 	(symbol "Connector_Generic:Conn_01x03"
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "7c3f4da6-8ccb-51fa-9614-4e3e32a032a2") (paper "A4") (title_block (title "5V / 3.3V power distribution board") (date "2026-12-27") (rev "A")) (lib_symbols 	(symbol "Connector_Generic:Conn_01x03"
 		(pin_names
 			(offset 1.016)
 			(hide yes)

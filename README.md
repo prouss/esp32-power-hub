@@ -3,9 +3,9 @@
 A small passive board that shares 5V and 3.3V between six 3-pin connectors.
 All six are wired in parallel, so any one of them can be the power input.
 
-![3D render of the rev B board](docs/board-render-rev-b.png)
+![3D render of the rev A board](docs/board-render-rev-a.png)
 
-**Status:** rev B. Passes KiCad's electrical and design rule checks. Not yet
+**Status:** rev A. Passes KiCad's electrical and design rule checks. Not yet
 ordered, built or tested.
 
 ## Connectors
@@ -19,14 +19,15 @@ Six JST-XH 3-pin headers (B3B-XH-A, 2.5 mm pitch), J1 to J6.
 | 3   | 3.3V |
 
 The board is 34 x 20 mm with two M2.5 mounting holes, 11 mm between centres.
+The revision and the license are printed on the back.
 
-![Board drawing with dimensions, top and bottom views](docs/board-drawing-rev-b.png)
+![Board drawing with dimensions, top and bottom views](docs/board-drawing-rev-a.png)
 
 ## Schematic
 
-![Schematic: six 3-pin connectors wired in parallel](docs/schematic-rev-b.png)
+![Schematic: six 3-pin connectors wired in parallel](docs/schematic-rev-a.png)
 
-Also available as a [PDF](docs/schematic-rev-b.pdf).
+Also available as a [PDF](docs/schematic-rev-a.pdf).
 
 ## Before you power it
 
