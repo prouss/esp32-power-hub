@@ -45,3 +45,10 @@ The files in `docs/` and `fabrication/` are exports. Regenerate them when the de
 kicad-cli sch erc --exit-code-violations power-hub.kicad_sch
 kicad-cli pcb drc --schematic-parity --exit-code-violations power-hub.kicad_pcb
 ```
+
+## License
+
+- **PCB:** [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt)
+- **Documentation:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
+
+See [LICENSE.md](LICENSE.md) for the details.
