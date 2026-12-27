@@ -3,7 +3,7 @@
 A small passive board that shares 5V and 3.3V between six 3-pin connectors.
 All six are wired in parallel, so any one of them can be the power input.
 
-![Board drawing](docs/board-drawing-rev-b.png)
+![3D render of the rev B board](docs/board-render-rev-b.png)
 
 **Status:** rev B. Passes KiCad's electrical and design rule checks. Not yet
 ordered, built or tested.
@@ -20,6 +20,14 @@ Six JST-XH 3-pin headers (B3B-XH-A, 2.5 mm pitch), J1 to J6.
 
 The board is 34 x 20 mm with two M2.5 mounting holes, 11 mm between centres.
 
+![Board drawing with dimensions, top and bottom views](docs/board-drawing-rev-b.png)
+
+## Schematic
+
+![Schematic: six 3-pin connectors wired in parallel](docs/schematic-rev-b.png)
+
+Also available as a [PDF](docs/schematic-rev-b.pdf).
+
 ## Before you power it
 
 - The input must supply **both** 5V and 3.3V. There is no regulator.
@@ -34,7 +42,7 @@ The board is 34 x 20 mm with two M2.5 mounting holes, 11 mm between centres.
 ## Files
 
 - `power-hub.kicad_pro`, `.kicad_sch`, `.kicad_pcb`: the design source. Needs KiCad 9 or newer.
-- `docs/`: schematic PDF and board drawing.
+- `docs/`: 3D render, board drawing, and the schematic as an image and a PDF.
 - `fabrication/`: gerber and drill files, zipped for upload to a board maker.
 
 The files in `docs/` and `fabrication/` are exports. Regenerate them when the design changes.

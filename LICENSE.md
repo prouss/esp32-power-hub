@@ -6,7 +6,7 @@ This repository uses a different license for each kind of content.
 
 | Content | Where | License |
 |---|---|---|
-| PCB: schematic, board, board drawing and manufacturing files | `power-hub.kicad_*`, `docs/` and `fabrication/` | [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt) |
+| PCB: schematic, board, board images and manufacturing files | `power-hub.kicad_*`, `docs/` and `fabrication/` | [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt) |
 | Documentation | Everything else | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 
 ## In short
