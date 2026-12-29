@@ -63,7 +63,7 @@ This project was made with the help of AI agents:
 
 ## License
 
-- **PCB:** [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt)
+- **PCB:** [CERN-OHL-P v2](LICENSES/CERN-OHL-P-2.0.txt)
 - **Documentation:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
 
 See [LICENSE.md](LICENSE.md) for the details.
